@@ -1,0 +1,12 @@
+Describe your extension(s) here before implementing them.
+// With the help of AI, I added a Snowflake example and reusable snowflake function.
+// I wanted to mimic the same sort of snowflake crafts I was able to do when I was a child, folding paper and cutting pieces out to create cool symmetrical patterns.
+// The animation starts with a flat sheet and folds it into a narrow stack.
+// I cut the folded stack one notch at a time and let the scraps fall away.
+// When the paper opens, those cuts repeat around the center, like a paper snowflake. 
+// Another animation plays that unfolds the paper snowflake. 
+// The Shape slider changes the number of arms. 
+// The Cuts per edge slider changes how many triangular notches I cut into each edge of the folded paper. 
+// For the animation, I had to use AI to change some things from the basic animation. 
+// The paper_snowflake function calculates where the notches go and returns that shape. 
+// The snowflake function stores it in paper and sets its timing.
